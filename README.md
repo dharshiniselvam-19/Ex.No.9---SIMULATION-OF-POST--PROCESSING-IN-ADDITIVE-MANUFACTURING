@@ -42,7 +42,7 @@
 ## Output:
 <img width="857" height="547" alt="WhatsApp Image 2026-12-06 at 9 13 47 PM" src="https://github.com/user-attachments/assets/c6a7b35d-0e21-4b7e-be76-ee26d5eb7d97" />
 
-### Name: Dhrshini S
+### Name: Dharshini S
 ### Register Number:26010031
 
 ## Result: 
